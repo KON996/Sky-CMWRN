@@ -1,0 +1,1 @@
+"""Desktop weather recognition studio."""

@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+*.sqlite
+test_images/
+test_result/inference_latency/
