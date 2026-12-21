@@ -8,5 +8,13 @@ __pycache__/
 *.ckpt
 *.onnx
 *.safetensors
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.webp
+*.tif
+*.tiff
 test_images/
 test_result/inference_latency/
