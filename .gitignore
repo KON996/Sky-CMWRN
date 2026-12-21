@@ -3,5 +3,10 @@ __pycache__/
 .pytest_cache/
 .idea/
 *.sqlite
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
 test_images/
 test_result/inference_latency/
