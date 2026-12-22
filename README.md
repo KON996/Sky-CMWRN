@@ -12,7 +12,7 @@ the source code and the CSV annotations used by the data loaders.
 - `datasets/`: CSV annotations used by the loaders.
 - `datasets/sky_labels.csv`: SPD sky-visibility labels.
 - `datasets/weather_dataset.csv`: WCID weather and scene labels.
-- `datasets/nosky_tendency_labels.csv`: NSLSD scene-lighting labels for 5,705 images.
+- `datasets/nosky_tendency_labels.csv`: NSLSD scene-lighting labels.
 
 The image files for all three datasets are included in the Zenodo release rather
 than in the GitHub repository. The release archive contains the SPD `no_sky`
@@ -39,8 +39,3 @@ The application loads model weights from the corresponding local model
 directories. The image data and model weights are managed separately from this
 source-code repository.
 
-## Reproducibility
-
-Dataset splitting uses the random seed specified in each loader. The NSLSD loader uses
-150 test images and 100 validation images per class, with the remaining annotated images
-used for training.
