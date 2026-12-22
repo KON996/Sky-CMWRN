@@ -38,4 +38,3 @@ python -m Sky_CMWRN.run_weather_studio
 The application loads model weights from the corresponding local model
 directories. The image data and model weights are managed separately from this
 source-code repository.
-
