@@ -1,16 +1,22 @@
 # Sky-CMWRN
 
-Code and image datasets for the Sky-CMWRN outdoor weather recognition system.
+Code and CSV annotations for the Sky-CMWRN outdoor weather recognition system.
+
+The SPD, WCID, and NSLSD image files are distributed through the unified
+[Zenodo release](https://doi.org/10.5281/zenodo.25493922). This repository keeps
+the source code and the CSV annotations used by the data loaders.
 
 ## Repository layout
 
 - `Sky_CMWRN/`: training, testing, inference, and desktop application code.
 - `datasets/`: CSV annotations used by the loaders.
-- `SPD/`: SPD images (`no_sky` and `weather`).
-- `WCID/`: WCID images (`weather`).
-- `NSLSD/`: NSLSD images and `datasets/nosky_tendency_labels.csv` labels.
+- `datasets/sky_labels.csv`: SPD sky-visibility labels.
+- `datasets/weather_dataset.csv`: WCID weather and scene labels.
+- `datasets/nosky_tendency_labels.csv`: NSLSD scene-lighting labels for 5,705 images.
 
-The NSLSD annotation file contains 5,705 image records, matching the 5,705 images in `NSLSD/`.
+The image files for all three datasets are included in the Zenodo release rather
+than in the GitHub repository. The release archive contains the SPD `no_sky`
+images, the shared `weather` images used by SPD and WCID, and the NSLSD images.
 
 ## Environment
 
@@ -29,7 +35,9 @@ The loaders resolve paths relative to this repository. For a different data loca
 python -m Sky_CMWRN.run_weather_studio
 ```
 
-The application loads the bundled model weights from the corresponding model directories.
+The application loads model weights from the corresponding local model
+directories. The image data and model weights are managed separately from this
+source-code repository.
 
 ## Reproducibility
 
